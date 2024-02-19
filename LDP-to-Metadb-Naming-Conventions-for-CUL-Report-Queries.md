@@ -1,4 +1,6 @@
-# LDP to Metadb Query Naming Convention Process - February 2024
+# LDP to Metadb Query Naming Convention Process
+## February 2024
+
 * Review and Prioritize queries by functional area
 * Archive queries no longer needed
 * Leave CR numbers in place, even if query is archived, to avoid confusion
